@@ -3,7 +3,7 @@
 
 ### 第一步：在components中加入组件配置：
 
-```
+```php
 'wechat' => [
     'class' => 'cdcchen\yii\wechat\QyClient',
     'cache' => 'cache',
@@ -15,7 +15,7 @@
 
 ### 第二步：在action代码中调用：
 
-```:php
+```php
 /* @var \cdcchen\yii\wechat\QyClient $wechat */
 $wechat = Yii::$app->get('wechat');
 
@@ -25,7 +25,7 @@ $token = $wechat->getAccessToken($corpId, $secret);
 ```
 
 $token 的类型为 \cdcchen\yii\wechat\Token：
-```
+```php
 cdcchen\yii\wechat\Token Object
 (
     [cropId] => wx4affdfc26d62c294
